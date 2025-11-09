@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.ipynb_checkpoints/
+.pytest_cache/
+.python-version
+
+# Entornos
+venv/
+.env
+.env.*
+*.env
+
+# Datos y modelos locales
+data/
+saved_model/
+checkpoints/
+*.pt
+*.bin
+
+# Entrenamiento / pruebas locales
+train/
+tests/
+notebooks/
+outputs/
+
+# Herramientas/IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Caché Hugging Face local
+huggingface/
+hf_cache/
+.cache/
